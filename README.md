@@ -13,7 +13,7 @@ A first-person forced-perspective puzzle game built in Unity. Pick up an object,
 
 ### 2. Clone the repo
 ```bash
-git clone https://github.com/HomasN/CS-4361-Project---Edgevision.git
+git clone https://github.com/HomasN/CS-4361-Project---ReBoxed.git
 ```
 You need to be added as a collaborator on the repo first.
 
