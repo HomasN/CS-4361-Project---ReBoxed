@@ -1,6 +1,6 @@
 # ReBoxed
 
-A first-person forced-perspective puzzle game built in Unity. Pick up an object, aim at a surface, and the object moves there and resizes so it looks the same size on screen, like in *Superliminal*.
+A first-person forced-perspective puzzle game built in Unity. Pick up an object, aim at a surface, and the object moves there and resizes so it looks the same size on screen.
 
 ## Teammate setup
 
